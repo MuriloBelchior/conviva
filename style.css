@@ -1,0 +1,263 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:wght@700;800;900&family=Nunito:wght@400;500;600;700;800;900&display=swap');
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background-color: #f5f0e8;
+    color: #49372d;
+    overflow-x: hidden;
+}
+
+/* TÍTULOS */
+
+h1, h2, h3, h4 {
+    font-family: 'Fraunces', serif;
+    font-weight: 900;
+}
+
+/* CABEÇALHO */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 7%;
+    background-color: #f5f0e8;
+}
+
+/* LOGO */
+
+.logo img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+/* MENU */
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    color: #49372d;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a6532e;
+}
+
+/* PÁGINA INICIAL */
+
+.inicio {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 55px;
+    padding: 75px 9%;
+    background-color: #e9dfd0;
+    min-height: 620px;
+}
+
+/* CONTEÚDO */
+
+.conteudo-inicio {
+    flex: 1;
+    max-width: 540px;
+}
+
+.conteudo-inicio h2 {
+    font-size: 44px;
+    line-height: 1.2;
+    color: #49372d;
+    margin-bottom: 22px;
+}
+
+.conteudo-inicio p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #715c4b;
+    margin-bottom: 30px;
+}
+
+/* BOTÃO */
+
+.botao {
+    display: inline-block;
+    background-color: #76563f;
+    color: white;
+    padding: 14px 27px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #59402e;
+}
+
+/* IMAGEM */
+
+.imagem-inicio {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.imagem-inicio img {
+    width: 100%;
+    max-width: 490px;
+    height: 440px;
+    object-fit: cover;
+    border-radius: 28px;
+    display: block;
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .logo img {
+        width: 175px;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .inicio {
+        gap: 30px;
+        padding: 60px 6%;
+    }
+
+    .conteudo-inicio h2 {
+        font-size: 36px;
+    }
+
+    .imagem-inicio img {
+        height: 370px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 12px 15px 18px;
+    }
+
+    .logo img {
+        width: 165px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px 19px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .inicio {
+        flex-direction: column;
+        text-align: center;
+        gap: 28px;
+        padding: 42px 20px 35px;
+        min-height: auto;
+    }
+
+    .conteudo-inicio {
+        width: 100%;
+        max-width: 430px;
+    }
+
+    .conteudo-inicio h2 {
+        font-size: 32px;
+        line-height: 1.2;
+        margin-bottom: 16px;
+    }
+
+    .conteudo-inicio p {
+        font-size: 14px;
+        line-height: 1.7;
+        margin-bottom: 22px;
+    }
+
+    .botao {
+        width: 100%;
+        max-width: 300px;
+        padding: 15px 20px;
+        font-size: 14px;
+    }
+
+    .imagem-inicio {
+        width: 100%;
+    }
+
+    .imagem-inicio img {
+        width: 100%;
+        max-width: 430px;
+        height: 300px;
+        border-radius: 22px;
+    }
+}
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 360px) {
+
+    .logo img {
+        width: 145px;
+    }
+
+    nav {
+        gap: 9px 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .conteudo-inicio h2 {
+        font-size: 28px;
+    }
+
+    .imagem-inicio img {
+        height: 250px;
+    }
+}

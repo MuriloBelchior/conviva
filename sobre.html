@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre nós | Conviva</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f0e8;
+            color: #49372d;
+            font-family: 'Nunito', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* CABEÇALHO */
+        .cabecalho {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 6%;
+        }
+
+        .logo {
+            width: 200px;
+            height: auto;
+            display: block;
+        }
+
+        .cabecalho nav {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .cabecalho nav a {
+            color: #594334;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .cabecalho nav a:hover {
+            color: #a64f2b;
+        }
+
+        /* CONTEÚDO */
+        .sobre {
+            max-width: 1050px;
+            margin: 35px auto 70px;
+            padding: 20px;
+        }
+
+        .sobre-topo {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .sobre-topo h1 {
+            color: #a64f2b;
+            font-family: 'Bree Serif', serif;
+            font-size: 44px;
+            font-weight: 400;
+            margin-bottom: 10px;
+        }
+
+        .sobre-topo p {
+            color: #715c4b;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        /* FOTOS POLAROID */
+        .galeria {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            margin: 35px auto 55px;
+            flex-wrap: wrap;
+        }
+
+        .polaroid {
+            background: #fffdf9;
+            padding: 10px 10px 18px;
+            width: 190px;
+            box-shadow: 0 6px 15px rgba(73, 55, 45, 0.16);
+            transition: transform 0.3s;
+        }
+
+        .polaroid:hover {
+            transform: rotate(0deg) scale(1.06);
+        }
+
+        .polaroid img {
+            width: 100%;
+            height: 165px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .polaroid p {
+            text-align: center;
+            color: #76563f;
+            font-family: 'Bree Serif', serif;
+            font-size: 15px;
+            margin-top: 12px;
+        }
+
+        .foto-um {
+            transform: rotate(-7deg);
+        }
+
+        .foto-dois {
+            transform: rotate(5deg);
+        }
+
+        .foto-tres {
+            transform: rotate(-4deg);
+        }
+
+        /* BLOCOS DE TEXTO */
+        .bloco-sobre {
+            background-color: #e9dfd0;
+            border-radius: 18px;
+            padding: 32px;
+            margin: 35px 0;
+            box-shadow: 0 4px 12px rgba(73, 55, 45, 0.06);
+        }
+
+        .bloco-sobre h2 {
+            color: #a64f2b;
+            font-family: 'Bree Serif', serif;
+            font-size: 29px;
+            font-weight: 400;
+            margin-bottom: 15px;
+        }
+
+        .bloco-sobre p {
+            color: #715c4b;
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.9;
+            margin-bottom: 12px;
+        }
+
+        .destaque {
+            color: #76563f;
+            font-weight: 900;
+        }
+
+        /* FOTO ENTRE OS TEXTOS */
+        .foto-meio {
+            display: flex;
+            justify-content: center;
+            margin: 45px auto;
+        }
+
+        .foto-meio .polaroid {
+            width: 220px;
+        }
+
+        .foto-meio .polaroid img {
+            height: 180px;
+        }
+
+        .frase-final {
+            text-align: center;
+            color: #a64f2b;
+            font-family: 'Bree Serif', serif;
+            font-size: 27px;
+            margin: 50px 10px 20px;
+        }
+
+        .frase-final span {
+            display: block;
+            color: #76563f;
+            font-family: 'Nunito', sans-serif;
+            font-size: 14px;
+            font-weight: 800;
+            margin-top: 12px;
+        }
+
+        /* CELULARES */
+        @media (max-width: 767px) {
+            .cabecalho {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 20px;
+            }
+
+            .logo {
+                width: 180px;
+            }
+
+            .cabecalho nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .cabecalho nav a {
+                font-size: 13px;
+            }
+
+            .sobre {
+                margin: 25px auto 45px;
+                padding: 15px;
+            }
+
+            .sobre-topo h1 {
+                font-size: 35px;
+            }
+
+            .sobre-topo p {
+                font-size: 14px;
+            }
+
+            .galeria {
+                gap: 12px;
+                margin: 30px auto 40px;
+            }
+
+            .polaroid {
+                width: 145px;
+                padding: 7px 7px 13px;
+            }
+
+            .polaroid img {
+                height: 125px;
+            }
+
+            .polaroid p {
+                font-size: 12px;
+            }
+
+            .bloco-sobre {
+                padding: 23px 20px;
+                margin: 25px 0;
+            }
+
+            .bloco-sobre h2 {
+                font-size: 25px;
+            }
+
+            .bloco-sobre p {
+                font-size: 14px;
+                line-height: 1.8;
+            }
+
+            .foto-meio {
+                margin: 35px auto;
+            }
+
+            .foto-meio .polaroid {
+                width: 190px;
+            }
+
+            .foto-meio .polaroid img {
+                height: 155px;
+            }
+
+            .frase-final {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <a href="index.html">
+            <img src="img/logo_conviva_transparente.png" alt="Logo Conviva" class="logo">
+        </a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main class="sobre">
+
+        <section class="sobre-topo">
+            <h1>Sobre a Conviva</h1>
+            <p>Cuidado, carinho e respeito em cada detalhe.</p>
+        </section>
+
+        <!-- FOTOS DO INÍCIO -->
+        <section class="galeria">
+
+            <div class="polaroid foto-um">
+                <img src="img/cachorropreto.jpeg" alt="Cachorro recebendo carinho">
+                <p>Amor em cada detalhe</p>
+            </div>
+
+            <div class="polaroid foto-dois">
+                <img src="img/bob.jpeg" alt="Cachorro durante passeio">
+                <p>Momentos especiais</p>
+            </div>
+
+            <div class="polaroid foto-tres">
+                <img src="img/gatopreto.jpeg" alt="Cachorro em hospedagem">
+                <p>Bem-estar sempre</p>
+            </div>
+
+        </section>
+
+        <section class="bloco-sobre">
+            <h2>Como tudo começou</h2>
+
+            <p>
+                A Conviva nasceu com o propósito de oferecer mais do que
+                serviços para pets: queremos proporcionar cuidado,
+                companhia e bem-estar, respeitando a individualidade
+                e as necessidades de cada animal.
+            </p>
+        </section>
+
+        <!-- FOTO ENTRE OS TEXTOS -->
+        <div class="foto-meio">
+            <div class="polaroid foto-dois">
+                <img src="img/mango.jpeg" alt="Cuidado e companhia para pets">
+                <p>Carinho que faz diferença</p>
+            </div>
+        </div>
+
+        <section class="bloco-sobre">
+            <h2>Quem está por trás da Conviva?</h2>
+
+            <p>
+                À frente da Conviva está <span class="destaque">Estela Felício</span>,
+                estudante de Medicina Veterinária, com dois anos de
+                experiência no cuidado de animais e formação complementar
+                na área de adestramento, incluindo cursos com o Cão Verso
+                do Repullio e os adestradores Dino e Alyne.
+            </p>
+        </section>
+
+        <section class="bloco-sobre">
+            <h2>O que nos move</h2>
+
+            <p>
+                Acreditamos que cada pet tem sua própria personalidade
+                e merece atenção individualizada. Por isso, nosso trabalho
+                é baseado no respeito, na responsabilidade, na paciência
+                e no carinho.
+            </p>
+
+            <p>
+                Nosso objetivo é construir uma relação de confiança com
+                cada tutor, oferecendo tranquilidade para as famílias
+                e experiências positivas para seus melhores amigos.
+            </p>
+        </section>
+
+        <div class="foto-meio">
+            <div class="polaroid foto-um">
+                <img src="img/adestramento.jpeg" alt="Cachorro em atividade de adestramento">
+                <p>Aprender também é carinho</p>
+            </div>
+        </div>
+
+        <p class="frase-final">
+            Conviva — cuidado, companhia e bem-estar para o seu melhor amigo.
+            <span>Feito com carinho para quem faz parte da família.</span>
+        </p>
+
+    </main>
+
+</body>
+</html>

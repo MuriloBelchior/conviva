@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Conviva</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f0e8;
+            color: #49372d;
+            font-family: 'Nunito', sans-serif;
+        }
+
+        .cabecalho {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px 6%;
+        }
+
+        .logo {
+            width: 200px;
+            height: auto;
+            display: block;
+        }
+
+        .cabecalho nav {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .cabecalho nav a {
+            color: #594334;
+            text-decoration: none;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .cabecalho nav a:hover {
+            color: #a64f2b;
+        }
+
+        .contato {
+            max-width: 850px;
+            margin: 55px auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .contato h1 {
+            color: #a64f2b;
+            font-family: 'Bree Serif', serif;
+            font-size: 42px;
+            font-weight: 400;
+            margin-bottom: 12px;
+        }
+
+        .contato > p {
+            color: #715c4b;
+            font-size: 16px;
+            font-weight: 700;
+            line-height: 1.7;
+            margin-bottom: 35px;
+        }
+
+        .opcoes-contato {
+            display: flex;
+            justify-content: center;
+            gap: 22px;
+            flex-wrap: wrap;
+        }
+
+        .card-contato {
+            background-color: #e9dfd0;
+            border-radius: 16px;
+            padding: 30px 22px;
+            width: 280px;
+            box-shadow: 0 4px 12px rgba(73, 55, 45, 0.07);
+        }
+
+        .card-contato h2 {
+            color: #a64f2b;
+            font-family: 'Bree Serif', serif;
+            font-size: 25px;
+            font-weight: 400;
+            margin-bottom: 10px;
+        }
+
+        .card-contato p {
+            color: #715c4b;
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .botao-contato {
+            display: inline-block;
+            background-color: #76563f;
+            color: white;
+            text-decoration: none;
+            padding: 12px 20px;
+            border-radius: 10px;
+            font-weight: 800;
+            font-size: 14px;
+            transition: background-color 0.3s;
+        }
+
+        .botao-contato:hover {
+            background-color: #594334;
+        }
+
+        @media (max-width: 767px) {
+            .cabecalho {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px 20px;
+            }
+
+            .logo {
+                width: 180px;
+            }
+
+            .cabecalho nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            .cabecalho nav a {
+                font-size: 13px;
+            }
+
+            .contato {
+                margin: 30px auto;
+            }
+
+            .contato h1 {
+                font-size: 34px;
+            }
+
+            .contato > p {
+                font-size: 14px;
+            }
+
+            .card-contato {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <a href="index.html">
+            <img src="img/logo_conviva_transparente.png" alt="Logo Conviva" class="logo">
+        </a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="servicos.html">Serviços</a>
+            <a href="sobre.html">Sobre nós</a>
+            <a href="contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <main class="contato">
+        <h1>Entre em contato</h1>
+
+        <p>
+            Ficou com alguma dúvida ou deseja saber mais sobre nossos serviços?
+            Estamos à disposição para conversar!
+        </p>
+
+        <div class="opcoes-contato">
+
+            <div class="card-contato">
+                <h2>WhatsApp</h2>
+                <p>
+                    Fale diretamente com a nossa equipe e tire suas dúvidas.
+                </p>
+
+                <a class="botao-contato"
+                   href="https://wa.me/5516999886606?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Conviva%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es."
+                   target="_blank">
+                    Falar pelo WhatsApp
+                </a>
+            </div>
+
+            <div class="card-contato">
+                <h2>Instagram</h2>
+                <p>
+                    Acompanhe a Conviva e fique por dentro das novidades.
+                </p>
+
+                <a class="botao-contato"
+                   href="https://www.instagram.com/dogwalker.e/"
+                   target="_blank">
+                    Acessar Instagram
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>

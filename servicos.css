@@ -1,0 +1,286 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f0e8;
+    font-family: 'Nunito', sans-serif;
+    color: #49372d;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+    width: 100%;
+}
+
+.logo {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+.cabecalho nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.cabecalho nav a {
+    color: #594334;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 800;
+    transition: color 0.3s;
+}
+
+.cabecalho nav a:hover {
+    color: #a64f2b;
+}
+
+/* TÍTULO E SUBTÍTULO */
+
+.servicos {
+    padding: 40px 20px 60px;
+}
+
+.titulo-servicos {
+    color: #a64f2b;
+    font-family: 'Bree Serif', serif;
+    font-size: 38px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.subtitulo-servicos {
+    color: #715c4b;
+    font-size: 15px;
+    line-height: 1.6;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* LISTA DE SERVIÇOS */
+
+.lista-servicos {
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.item-servico {
+    background-color: #e9dfd0;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(73, 55, 45, 0.07);
+}
+
+.item-servico summary {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.item-servico summary::-webkit-details-marker {
+    display: none;
+}
+
+.item-servico summary img {
+    width: 115px;
+    height: 115px;
+    object-fit: cover;
+    border-radius: 12px;
+    flex-shrink: 0;
+}
+
+.info-servico {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.info-servico h2 {
+    color: #a64f2b;
+    font-family: 'Bree Serif', serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.info-servico p {
+    color: #715c4b;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 700;
+}
+
+.info-servico strong {
+    color: #76563f;
+    font-size: 13px;
+    font-weight: 900;
+}
+
+.info-servico span {
+    color: #a64f2b;
+    font-size: 13px;
+    font-weight: 900;
+    margin-top: 3px;
+}
+
+/* DETALHES DOS SERVIÇOS */
+
+.detalhes-servico {
+    border-top: 1px solid #cbb9a5;
+    padding: 20px;
+}
+
+.detalhes-servico h3 {
+    color: #a64f2b;
+    font-family: 'Bree Serif', serif;
+    font-size: 21px;
+    font-weight: 400;
+    margin-bottom: 12px;
+}
+
+.detalhes-servico p {
+    color: #715c4b;
+    font-size: 14px;
+    line-height: 1.7;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.detalhes-servico ul {
+    padding-left: 22px;
+    margin-bottom: 12px;
+    color: #715c4b;
+    font-size: 14px;
+    line-height: 1.8;
+    font-weight: 700;
+}
+
+/* BOTÕES DO WHATSAPP */
+
+.botao-whatsapp {
+    display: inline-block;
+    background-color: #76563f;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800;
+    font-size: 14px;
+    margin-top: 12px;
+    transition: background-color 0.3s;
+}
+
+.botao-whatsapp:hover {
+    background-color: #594334;
+}
+
+/* COMPUTADORES */
+
+@media (min-width: 768px) {
+
+    .servicos {
+        padding: 50px 30px 60px;
+    }
+
+    .titulo-servicos {
+        font-size: 42px;
+    }
+
+    .item-servico summary img {
+        width: 130px;
+        height: 115px;
+    }
+
+    .info-servico h2 {
+        font-size: 27px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 767px) {
+
+    .cabecalho {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .logo {
+        width: 180px;
+    }
+
+    .cabecalho nav {
+        gap: 15px;
+    }
+
+    .cabecalho nav a {
+        font-size: 13px;
+    }
+
+    .servicos {
+        padding: 30px 15px 45px;
+    }
+
+    .titulo-servicos {
+        font-size: 32px;
+    }
+
+    .subtitulo-servicos {
+        font-size: 14px;
+        margin-bottom: 25px;
+    }
+
+    .item-servico summary {
+        gap: 12px;
+        padding: 10px;
+    }
+
+    .item-servico summary img {
+        width: 100px;
+        height: 105px;
+    }
+
+    .info-servico h2 {
+        font-size: 21px;
+    }
+
+    .info-servico p {
+        font-size: 12px;
+    }
+
+    .info-servico strong,
+    .info-servico span {
+        font-size: 12px;
+    }
+
+    .detalhes-servico {
+        padding: 15px;
+    }
+
+    .botao-whatsapp {
+        display: block;
+        text-align: center;
+        font-size: 13px;
+    }
+}
