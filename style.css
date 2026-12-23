@@ -17,8 +17,6 @@ body {
     overflow-x: hidden;
 }
 
-/* TÍTULOS */
-
 h1, h2, h3, h4 {
     font-family: 'Fraunces', serif;
     font-weight: 900;
@@ -33,8 +31,6 @@ header {
     padding: 15px 7%;
     background-color: #f5f0e8;
 }
-
-/* LOGO */
 
 .logo img {
     width: 200px;
@@ -63,27 +59,24 @@ nav a:hover {
     color: #a6532e;
 }
 
-/* PÁGINA INICIAL */
+/* APRESENTAÇÃO INICIAL */
 
 .inicio {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 55px;
-    padding: 75px 9%;
+    justify-content: center;
+    text-align: center;
+    padding: 85px 9%;
     background-color: #e9dfd0;
-    min-height: 620px;
+    min-height: 420px;
 }
 
-/* CONTEÚDO */
-
 .conteudo-inicio {
-    flex: 1;
-    max-width: 540px;
+    max-width: 720px;
 }
 
 .conteudo-inicio h2 {
-    font-size: 44px;
+    font-size: 46px;
     line-height: 1.2;
     color: #49372d;
     margin-bottom: 22px;
@@ -115,22 +108,127 @@ nav a:hover {
     background-color: #59402e;
 }
 
-/* IMAGEM */
+/* GALERIA */
 
-.imagem-inicio {
-    flex: 1;
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.galeria {
+    padding: 65px 0 80px;
 }
 
-.imagem-inicio img {
+.titulo-galeria {
+    text-align: center;
+    padding: 0 20px;
+    margin-bottom: 45px;
+}
+
+.titulo-galeria h2 {
+    font-size: 36px;
+    color: #49372d;
+    margin-bottom: 12px;
+}
+
+.titulo-galeria p {
+    font-size: 16px;
+    color: #715c4b;
+}
+
+/* CATEGORIAS */
+
+.categoria-galeria {
+    margin-bottom: 48px;
+    padding: 0 7%;
+}
+
+.cabecalho-categoria {
+    margin-bottom: 18px;
+}
+
+.cabecalho-categoria h3 {
+    font-size: 25px;
+    color: #49372d;
+}
+
+/* ÁREA DO CARROSSEL */
+
+.carrossel {
+    position: relative;
     width: 100%;
-    max-width: 490px;
-    height: 440px;
+    overflow: hidden;
+    touch-action: pan-y;
+    cursor: grab;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.carrossel:active {
+    cursor: grabbing;
+}
+
+/* FAIXA DE FOTOS */
+
+.faixa-fotos {
+    display: flex;
+    gap: 18px;
+    width: max-content;
+    transition: transform 0.4s ease;
+    will-change: transform;
+}
+
+/* FOTOS */
+
+.faixa-fotos img {
+    width: 280px;
+    height: 190px;
     object-fit: cover;
-    border-radius: 28px;
+    border-radius: 16px;
     display: block;
+    flex-shrink: 0;
+    transition: transform 0.3s;
+    pointer-events: none;
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
+.faixa-fotos img:hover {
+    transform: scale(1.03);
+}
+
+/* SETAS DO CARROSSEL */
+
+.controles-carrossel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 12px;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.seta-carrossel {
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(73, 55, 45, 0.85);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: auto;
+    transition: 0.3s;
+    flex-shrink: 0;
+}
+
+.seta-carrossel:hover {
+    background-color: #a6532e;
+    transform: scale(1.08);
 }
 
 /* TABLETS */
@@ -154,16 +252,21 @@ nav a:hover {
     }
 
     .inicio {
-        gap: 30px;
-        padding: 60px 6%;
+        padding: 70px 6%;
+        min-height: 380px;
     }
 
     .conteudo-inicio h2 {
-        font-size: 36px;
+        font-size: 38px;
     }
 
-    .imagem-inicio img {
-        height: 370px;
+    .categoria-galeria {
+        padding: 0 5%;
+    }
+
+    .faixa-fotos img {
+        width: 250px;
+        height: 180px;
     }
 }
 
@@ -194,16 +297,12 @@ nav a:hover {
     }
 
     .inicio {
-        flex-direction: column;
-        text-align: center;
-        gap: 28px;
-        padding: 42px 20px 35px;
+        padding: 55px 20px;
         min-height: auto;
     }
 
     .conteudo-inicio {
         width: 100%;
-        max-width: 430px;
     }
 
     .conteudo-inicio h2 {
@@ -225,15 +324,55 @@ nav a:hover {
         font-size: 14px;
     }
 
-    .imagem-inicio {
-        width: 100%;
+    /* GALERIA NO CELULAR */
+
+    .galeria {
+        padding: 45px 0 55px;
     }
 
-    .imagem-inicio img {
-        width: 100%;
-        max-width: 430px;
-        height: 300px;
-        border-radius: 22px;
+    .titulo-galeria {
+        margin-bottom: 35px;
+    }
+
+    .titulo-galeria h2 {
+        font-size: 28px;
+    }
+
+    .titulo-galeria p {
+        font-size: 14px;
+    }
+
+    .categoria-galeria {
+        padding: 0 20px;
+        margin-bottom: 35px;
+    }
+
+    .cabecalho-categoria h3 {
+        font-size: 22px;
+    }
+
+    .faixa-fotos {
+        gap: 13px;
+    }
+
+    .faixa-fotos img {
+        width: 78vw;
+        max-width: 310px;
+        height: 200px;
+        border-radius: 14px;
+    }
+
+    /* SETAS VISÍVEIS NO CELULAR */
+
+    .controles-carrossel {
+        display: flex;
+        padding: 0 8px;
+    }
+
+    .seta-carrossel {
+        width: 36px;
+        height: 36px;
+        font-size: 19px;
     }
 }
 
@@ -257,7 +396,7 @@ nav a:hover {
         font-size: 28px;
     }
 
-    .imagem-inicio img {
-        height: 250px;
+    .faixa-fotos img {
+        height: 180px;
     }
 }
